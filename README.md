@@ -7,6 +7,10 @@ El proyecto a escoger fué el juego de adivinanza, me gustan mucho los juegos, a
 Fué realmente intretenido crearlo, al principio no sabia como crear números aleatorios, pero encontré como, era una librería que lo permítia y gracias a ella, pude crear mi código
 
 
+NOTA:
+No pude realizar el video, debido a que la cámara con la que grababa era de mi hermano y la necesitaba.
+
+
 // DECLARACIÓN DE IA //
 
 Declaro que he usado IA.
